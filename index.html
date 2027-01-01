@@ -97,7 +97,43 @@ footer{background:#161a16;color:#e6dfd1;padding:38px 0 22px}.footer-grid{display
 @media(max-width:900px){.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:78px;left:0;right:0;background:var(--cream);padding:20px;flex-direction:column;border-bottom:1px solid #cdbfa6}.nav-links.open{display:flex}.hero-grid,.heritage-grid,.about-grid,.contact-grid,.intro-grid{grid-template-columns:1fr}.hero-grid{padding-top:55px;gap:30px}.hero-card{height:420px}.cards.four,.pricing-grid,.steps,.cred-grid{grid-template-columns:1fr 1fr}.intro-grid{gap:20px}.heritage-grid{gap:45px}}
 @media(max-width:600px){.container{width:min(100% - 28px,1160px)}.section{padding:68px 0}.hero-grid{min-height:auto;padding-bottom:75px}.hero h1{font-size:52px}.section-heading h2,.heritage-copy h2,.about h2,.contact h2,.intro-grid h2,.faq h2{font-size:43px}.hero-card{width:88%;height:390px}.report{padding:26px}.report h2{font-size:34px}.cards.four,.pricing-grid,.steps,.cred-grid{grid-template-columns:1fr}.price-card.featured{transform:none}.heritage-art{height:390px}.contact-form{grid-template-columns:1fr;padding:24px}.contact-form label{grid-column:1/-1}.footer-grid{flex-direction:column;align-items:flex-start}.trust-row{gap:9px 15px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
-  </style>
+  
+.heritage .heritage-grid{gap:56px;align-items:center}
+.heritage .heritage-art{height:auto;position:relative;display:grid;grid-template-columns:1fr 1fr;gap:12px;min-width:0}
+.research-overline{grid-column:1/-1;color:var(--gold2);font-size:11px;font-weight:800;letter-spacing:.17em;text-transform:uppercase;display:flex;align-items:center;gap:10px;margin:0 0 0 3px}
+.research-overline:after{content:"";height:1px;background:rgba(214,180,111,.6);flex:1}
+.research-card{margin:0;min-width:0;overflow:hidden;border-radius:13px;background:#f7f1e4;color:#173b2b;border:1px solid #d6b46f;box-shadow:0 12px 25px rgba(0,0,0,.22)}
+.research-card.primary{grid-column:1/-1;display:grid;grid-template-columns:1.25fr .75fr;align-items:stretch}
+.research-card .research-photo{background:#e1d5bd;display:block;width:100%;height:144px;object-fit:contain;padding:7px}
+.research-card.primary .research-photo{height:100%;max-height:224px;object-fit:contain;padding:8px}
+.research-card figcaption{padding:12px 13px;line-height:1.35}
+.research-card .tag{display:block;color:#8b6630;font-size:9px;letter-spacing:.11em;text-transform:uppercase;font-weight:800;margin-bottom:6px}
+.research-card b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:24px;line-height:1.05;margin:0 0 5px}
+.research-card p{font-size:11px;color:#4e5145;margin:0;line-height:1.45}
+.research-card a{font-size:10px;color:#335444;text-decoration:underline}
+.research-route{min-height:144px;padding:13px 12px 9px;background:radial-gradient(circle at bottom right,#e7d5ad,transparent 68%),#eadfca;display:grid;gap:6px}
+.route-stop{font-size:11px;color:#173b2b;display:flex;align-items:center;gap:7px;line-height:1.15}
+.route-stop i{width:9px;height:9px;display:inline-block;transform:rotate(45deg);background:#a57a36;flex-shrink:0}
+.route-stop.lead i{background:transparent;border:1px dashed #a57a36}
+.route-stop span{display:block;font-size:9px;color:#635a4c;margin-top:1px}
+.heritage .research-note{grid-column:1/-1;margin:2px 3px 0;font-size:11px;line-height:1.45;color:#d8cbb2}
+@media(max-width:900px){.heritage .heritage-grid{gap:32px}}
+@media(max-width:600px){
+.heritage .heritage-art{grid-template-columns:1fr 1fr;gap:10px}
+.research-card.primary{grid-template-columns:1fr}
+.research-card.primary .research-photo{height:174px;max-height:none;object-fit:contain}
+.research-card.primary figcaption{padding:12px}
+.research-card .research-photo{height:105px}
+.research-card b{font-size:20px}
+.research-card figcaption{padding:10px}
+.research-card p{font-size:10px}
+.research-card .tag{font-size:8px}
+.research-route{min-height:105px;padding:8px;gap:4px}
+.route-stop{font-size:10px}
+.route-stop span{font-size:8px}
+.heritage .research-note{font-size:10px}
+}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -140,7 +176,8 @@ footer{background:#161a16;color:#e6dfd1;padding:38px 0 22px}.footer-grid{display
       <article class="service-card"><div class="icon" aria-hidden="true">🗺️</div><h3>Maps &amp; Migration</h3><p>Historical maps, land locations, county history, and the movement of families across states, counties, and generations.</p></article>
     </div></div></section>
 
-    <section class="section heritage"><div class="container heritage-grid"><div class="heritage-art" aria-hidden="true"><div class="photo photo-one"><span>1870s</span></div><div class="photo photo-two"><span>Family records</span></div><div class="map-card"><span class="pin pin-a"></span><span class="pin pin-b"></span><span class="route"></span><small>Migration &amp; land history</small></div></div><div class="heritage-copy"><p class="eyebrow">A history you can hold onto</p><h2>We turn research into a family story—not a pile of screenshots.</h2><p>Your final report can include ancestor profiles, family-tree charts, timelines, record summaries, historical maps, military details, cemetery information, and explanations of conflicting evidence.</p><ul class="check-list"><li>Clear distinction between confirmed, probable, and unresolved findings</li><li>Source notes so you know where information came from</li><li>Historical context that makes the names meaningful</li><li>Beautiful PDF reports designed to keep and share with family</li></ul></div></div></section>
+    <section class="section heritage" id="family-discoveries"><div class="container heritage-grid"><div class="heritage-art"><div class="research-overline">From our own family history</div><figure class="research-card primary"><img class="research-photo" src="assets/cooprider-family.webp" alt="Historical photograph of Wesley Cooprider and Samira Jones Cooprider"><figcaption><span class="tag">Family photograph</span><b>Putting faces to the names</b><p>Wesley Cooprider and Samira Jones Cooprider. From the founders’ family research collection.</p></figcaption></figure><figure class="research-card"><img class="research-photo" src="assets/wesley-pension.webp" alt="Civil War pension index card for Wesley Cooprider"><figcaption><span class="tag">Military records</span><b>A soldier’s story</b><p>Wesley Cooprider’s Civil War pension index card, U.S. pension records.</p></figcaption></figure>
+<figure class="research-card"><div class="research-route" role="img" aria-label="Family migration research trail: Germany under investigation, Maryland family tradition, Pennsylvania and Indiana historical records"><div class="route-stop lead"><i></i><div>Germany<span>Origin under investigation</span></div></div><div class="route-stop lead"><i></i><div>Maryland<span>Family tradition</span></div></div><div class="route-stop"><i></i><div>Pennsylvania<span>Historical records</span></div></div><div class="route-stop"><i></i><div>Indiana<span>Documented settlement</span></div></div></div><figcaption><span class="tag">Migration &amp; land</span><b>Tracing the journey</b><p>Research trail, not a confirmed travel route.</p></figcaption></figure><p class="research-note">Actual family research examples. We distinguish documented evidence from leads still being investigated.</p></div><div class="heritage-copy"><p class="eyebrow">A history you can hold onto</p><h2>We turn research into a family story—not a pile of screenshots.</h2><p>Your final report can include ancestor profiles, family-tree charts, timelines, record summaries, historical maps, military details, cemetery information, and explanations of conflicting evidence.</p><ul class="check-list"><li>Clear distinction between confirmed, probable, and unresolved findings</li><li>Source notes so you know where information came from</li><li>Historical context that makes the names meaningful</li><li>Beautiful PDF reports designed to keep and share with family</li></ul></div></div></section>
 
     <section id="packages" class="section packages"><div class="container"><div class="section-heading centered"><p class="eyebrow dark">Simple starting prices</p><h2>Choose your research package</h2><p>Every family is different. These packages provide a starting point, and custom projects are available when your question does not fit neatly into a tier.</p></div><div class="pricing-grid">
       <article class="price-card"><p class="tier">Starter</p><div class="price">$99</div><p class="price-sub">A focused introduction to your family history.</p><ul><li>Up to 3 generations</li><li>Basic record research</li><li>Family tree chart</li><li>Written summary report</li></ul><a class="btn btn-outline" href="#contact" data-package="Starter">Choose Starter</a></article>
