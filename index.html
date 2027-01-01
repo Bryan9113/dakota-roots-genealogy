@@ -140,12 +140,27 @@ footer{background:#161a16;color:#e6dfd1;padding:38px 0 22px}.footer-grid{display
 .route-stop span{font-size:8px}
 .heritage .research-note{font-size:10px}
 }
-.inquiry-card{background:#fbf7ee;color:var(--ink);min-width:0;border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
-.inquiry-intro,.inquiry-fallback{margin:0;padding:18px 22px;font-size:14px;color:var(--muted);line-height:1.6}
-.inquiry-intro strong{font-size:19px;color:var(--green)}
-.inquiry-card iframe{display:block;width:100%;min-width:0;height:1110px;border:0;background:#fff}
-.inquiry-fallback a{font-weight:700;color:var(--green)}
-@media(max-width:600px){.inquiry-card iframe{height:1320px}.inquiry-intro,.inquiry-fallback{padding:16px}}
+.native-inquiry{position:relative;background:linear-gradient(155deg,#1f4633,#122d21);color:#f7f1e4;border:1px solid #a4834c;border-radius:18px;padding:28px;box-shadow:0 16px 42px rgba(0,0,0,.25);min-width:0;gap:16px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.inquiry-heading{grid-column:1/-1;margin-bottom:8px;padding-bottom:18px;border-bottom:1px solid #d6b46f55}
+.inquiry-heading .eyebrow{color:#d6b46f;font-size:11px;margin:0 0 9px}
+.inquiry-heading h3{font-family:"Cormorant Garamond",Georgia,serif;font-size:37px;line-height:1.04;font-weight:700;color:#f7f1e4;margin:0 0 10px}
+.inquiry-heading>p:last-child{font-size:14px;color:#d2d9cf;margin:0}
+.native-inquiry label{color:#f7f1e4;font-weight:700;font-size:12px;letter-spacing:.055em}
+.native-inquiry label span{color:#e4c884}
+.native-inquiry label .optional{color:#c2cbbd;font-weight:400;font-size:11px;text-transform:none;letter-spacing:0}
+.native-inquiry input,.native-inquiry select,.native-inquiry textarea{background:#102b20;color:#f7f1e4;border:1px solid #75907c;border-radius:9px;font-size:16px;font-weight:400;line-height:1.4;letter-spacing:0;padding:13px 12px;color-scheme:dark;min-width:0}
+.native-inquiry input::placeholder,.native-inquiry textarea::placeholder{color:#b5c0b4;opacity:1}
+.native-inquiry input:focus,.native-inquiry select:focus,.native-inquiry textarea:focus{outline:3px solid #d6b46f66;border-color:#d6b46f}
+.native-inquiry textarea{resize:vertical;min-height:124px}
+.inquiry-submit{background:#d6b46f;color:#173b2b;border:1px solid #d6b46f;justify-content:center;min-height:52px;font-size:16px;font-weight:800;width:100%;cursor:pointer}
+.inquiry-submit:hover,.inquiry-submit:focus{background:#e7cc92;color:#173b2b}
+.inquiry-submit:disabled{opacity:.65;cursor:wait}
+.inquiry-trap{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+.native-inquiry .form-note,.inquiry-fallback{grid-column:1/-1;color:#d2d9cf;font-size:12px;margin:0;line-height:1.65}
+.inquiry-fallback a{color:#e4c884;text-decoration:underline;font-weight:600}
+.inquiry-result{grid-column:1/-1;background:#132f22;border:1px solid #a4834c;color:#f7f1e4;border-radius:9px;padding:14px;margin:0;font-size:14px}
+.inquiry-result.error{border-color:#e7b3a7;color:#ffe2d9}
+@media(max-width:600px){.native-inquiry{grid-template-columns:minmax(0,1fr);padding:21px;gap:15px}.inquiry-heading h3{font-size:32px}.native-inquiry .inquiry-heading{margin-bottom:0}.native-inquiry label{font-size:12px}}
 </style>
 </head>
 <body>
@@ -210,7 +225,7 @@ footer{background:#161a16;color:#e6dfd1;padding:38px 0 22px}.footer-grid{display
       <details><summary>What if records disagree with each other?</summary><p>Conflicting records are common in genealogy. We compare dates, places, names, relationships, and source quality, then explain the conflict rather than hiding it.</p></details>
     </div></div></section>
 
-    <section id="contact" class="section contact"><div class="container contact-grid"><div class="contact-copy"><p class="eyebrow">Start your search</p><h2>What would you like to learn about your family?</h2><p>Send the basics through our private inquiry form and we’ll have what we need to begin discussing a research plan with you.</p><div class="contact-details"><a href="mailto:bryan@dakotarootsgenealogy.com">✉ bryan@dakotarootsgenealogy.com</a><a href="tel:+16053052735">☎ 605-305-2735</a><a href="sms:+16053052735">💬 Text Dakota Roots</a></div><p class="contact-note">Please avoid sending Social Security numbers, financial information, passwords, or other highly sensitive personal information through the inquiry form, email or text.</p></div><div class="inquiry-card" id="contactForm"><p class="inquiry-intro"><strong>Start a free inquiry</strong><br />Submit your request directly below. No Google account or payment is required.</p><iframe title="Dakota Roots Genealogy customer research inquiry form" src="https://docs.google.com/forms/d/e/1FAIpQLSfHgeaUHMDzOa7tAnBnrMo0yL37hoYDYyjGlu82JLoh5oGtXg/viewform?embedded=true" width="100%" height="1110" frameborder="0" marginheight="0" marginwidth="0" loading="lazy">Loading the research inquiry form…</iframe><p class="inquiry-fallback">Having trouble with the form? <a href="https://docs.google.com/forms/d/e/1FAIpQLSfHgeaUHMDzOa7tAnBnrMo0yL37hoYDYyjGlu82JLoh5oGtXg/viewform" target="_blank" rel="noopener noreferrer">Open the inquiry form in a new tab</a> or <a href="mailto:bryan@dakotarootsgenealogy.com">email Bryan directly</a>.</p></div></div></section>
+    <section id="contact" class="section contact"><div class="container contact-grid"><div class="contact-copy"><p class="eyebrow">Start your search</p><h2>What would you like to learn about your family?</h2><p>Send the basics through our private inquiry form and we’ll have what we need to begin discussing a research plan with you.</p><div class="contact-details"><a href="mailto:bryan@dakotarootsgenealogy.com">✉ bryan@dakotarootsgenealogy.com</a><a href="tel:+16053052735">☎ 605-305-2735</a><a href="sms:+16053052735">💬 Text Dakota Roots</a></div><p class="contact-note">Please avoid sending Social Security numbers, financial information, passwords, or other highly sensitive personal information through the inquiry form, email or text.</p></div><form class="contact-form native-inquiry" id="contactForm" aria-labelledby="inquiryHeading"><div class="inquiry-heading"><p class="eyebrow">LET'S UNCOVER YOUR STORY</p><h3 id="inquiryHeading">Start your research inquiry</h3><p>Tell Bryan what you’re hoping to discover. No account or payment required.</p></div><label for="inquiry-name">Your name <span aria-hidden="true">*</span><input id="inquiry-name" name="name" type="text" required autocomplete="name" maxlength="120" placeholder="Full name"></label><label for="inquiry-email">Email address <span aria-hidden="true">*</span><input id="inquiry-email" name="email" type="email" required autocomplete="email" maxlength="254" placeholder="you@example.com"></label><label for="package">Research package <span class="optional">(optional)</span><select id="package" name="package"><option>Not sure yet</option><option>Starter — $99</option><option>Heritage — $249</option><option>Legacy — $449+</option><option>Custom project</option></select></label><label for="inquiry-location">Family location <span class="optional">(optional)</span><input id="inquiry-location" name="location" type="text" maxlength="200" placeholder="City, state or country"></label><label class="full-row" for="inquiry-message">What are you hoping to learn? <span aria-hidden="true">*</span><textarea id="inquiry-message" name="message" required maxlength="4000" rows="5" placeholder="Share what you know and what you want to discover..."></textarea></label><div class="inquiry-trap" aria-hidden="true"><label for="inquiry-website">Leave this field empty</label><input id="inquiry-website" name="website" tabindex="-1" autocomplete="off"></div><button class="btn inquiry-submit" type="submit">Send my inquiry <span aria-hidden="true">→</span></button><p class="inquiry-result" role="status" aria-live="polite" id="inquiryResult" hidden></p><p class="form-note">Your information is privately saved so Bryan can respond. Please don’t include passwords, financial information, Social Security numbers or sensitive details about living people.</p><p class="inquiry-fallback">If you have trouble submitting, <a href="https://docs.google.com/forms/d/e/1FAIpQLSfHgeaUHMDzOa7tAnBnrMo0yL37hoYDYyjGlu82JLoh5oGtXg/viewform" target="_blank" rel="noopener noreferrer">use the backup inquiry form</a> or <a href="mailto:bryan@dakotarootsgenealogy.com">email Bryan directly</a>.</p></form></div></section>
   </main>
 
   <footer><div class="container footer-grid"><div class="brand footer-brand"><span class="brand-mark" aria-hidden="true">🌳</span><span><strong>Dakota Roots</strong><small>Genealogy</small></span></div><p>Discover • Preserve • Honor</p><div class="footer-links"><a href="#services">Services</a><a href="#faq">FAQ</a><a href="mailto:bryan@dakotarootsgenealogy.com">Email</a><a href="tel:+16053052735">Call/Text</a></div></div><div class="container copyright">© <span id="year"></span> Dakota Roots Genealogy. South Dakota, USA. All rights reserved.</div></footer>
@@ -220,6 +235,28 @@ const toggle=document.querySelector('.menu-toggle');
 const nav=document.querySelector('.nav-links');
 toggle?.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'✕':'☰'});
 document.querySelectorAll('.nav-links a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');toggle?.setAttribute('aria-expanded','false');if(toggle)toggle.textContent='☰'}));
+const inquiryForm=document.getElementById('contactForm');
+const inquiryResult=document.getElementById('inquiryResult');
+const packageChoices={Starter:'Starter — $99',Heritage:'Heritage — $249',Legacy:'Legacy — $449+'};
+document.querySelectorAll('[data-package]').forEach(link=>link.addEventListener('click',()=>{const pkg=packageChoices[link.dataset.package];if(pkg)document.getElementById('package').value=pkg}));
+let requestId;
+inquiryForm?.addEventListener('submit',async e=>{
+ e.preventDefault();if(!inquiryForm.reportValidity())return;
+ const button=inquiryForm.querySelector('button[type="submit"]');if(button.disabled)return;
+ requestId ||= crypto.randomUUID();
+ button.disabled=true;button.textContent='Sending your inquiry…';inquiryResult.hidden=true;
+ const payload=Object.fromEntries(new FormData(inquiryForm));payload.requestId=requestId;
+ try{
+   const result=await fetch('/api/inquiry',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+   const data=await result.json();
+   if(!result.ok||data.ok!==true)throw new Error(data.error||'Unable to submit right now. Please try again.');
+   inquiryResult.textContent='Thank you! Your inquiry was received. Bryan will be in touch about next steps.';
+   inquiryResult.classList.remove('error');inquiryResult.hidden=false;inquiryForm.reset();requestId=undefined;
+ }catch(error){
+   inquiryResult.textContent='Your inquiry could not be confirmed. Please try again or use the backup form below.';
+   inquiryResult.classList.add('error');inquiryResult.hidden=false;
+ }finally{button.disabled=false;button.innerHTML='Send my inquiry <span aria-hidden="true">→</span>';}
+});
 document.getElementById('year').textContent=new Date().getFullYear();
   </script>
   <!-- Privacy-friendly, cookie-free Vercel Web Analytics -->
