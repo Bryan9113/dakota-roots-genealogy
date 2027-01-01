@@ -218,5 +218,8 @@ document.querySelectorAll('[data-package]').forEach(link=>link.addEventListener(
 document.getElementById('contactForm')?.addEventListener('submit',(e)=>{e.preventDefault();const name=document.getElementById('name').value.trim();const email=document.getElementById('email').value.trim();const pkg=document.getElementById('package').value;const location=document.getElementById('location').value.trim();const message=document.getElementById('message').value.trim();const subject=encodeURIComponent(`Genealogy inquiry from ${name} — ${pkg}`);const body=encodeURIComponent(`Hello Dakota Roots Genealogy,\n\nMy name is ${name}.\nMy email is ${email}.\nPackage interest: ${pkg}\nPrimary family location: ${location||'Not provided'}\n\nWhat I am hoping to learn:\n${message}\n\nThank you.`);window.location.href=`mailto:bryanolson1113@gmail.com?subject=${subject}&body=${body}`});
 document.getElementById('year').textContent=new Date().getFullYear();
   </script>
+  <!-- Privacy-friendly, cookie-free Vercel Web Analytics -->
+  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
