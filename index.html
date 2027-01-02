@@ -260,7 +260,39 @@ inquiryForm?.addEventListener('submit',async e=>{
 document.getElementById('year').textContent=new Date().getFullYear();
   </script>
   <!-- Privacy-friendly, cookie-free Vercel Web Analytics -->
-  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+  <script>
+    (function () {
+      var key = 'dakota-roots-analytics-optout';
+      var url = new URL(window.location.href);
+      var mode = url.searchParams.get('owner-preview');
+      var excluded = false;
+      var saved = false;
+      try {
+        if (mode === '1') localStorage.setItem(key, '1');
+        if (mode === '0') localStorage.removeItem(key);
+        excluded = localStorage.getItem(key) === '1';
+        saved = true;
+      } catch (_) {
+        excluded = mode === '1';
+      }
+      if (mode === '1' || mode === '0') {
+        url.searchParams.delete('owner-preview');
+        try { history.replaceState(history.state, '', url.pathname + url.search + url.hash); } catch (_) {}
+        document.addEventListener('DOMContentLoaded', function () {
+          var note = document.createElement('div');
+          note.setAttribute('role', 'status');
+          note.style.cssText = 'position:fixed;bottom:16px;left:16px;right:16px;max-width:460px;margin:auto;padding:14px 18px;border:1px solid #d6b46f;border-radius:10px;background:#173b2b;color:#fff7e6;box-shadow:0 4px 18px #0004;z-index:10000;font:15px/1.45 system-ui,sans-serif;';
+          note.textContent = excluded
+            ? (saved ? 'Owner preview enabled. Visits from this browser will not count in analytics.' : 'Owner preview enabled for this visit only. Browser storage is unavailable.')
+            : 'Analytics tracking is enabled in this browser.';
+          document.body.appendChild(note);
+          setTimeout(function () { note.remove(); }, 8000);
+        }, { once: true });
+      }
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+      if (excluded) window.va('beforeSend', function () { return null; });
+    })();
+  </script>
   <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
